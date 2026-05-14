@@ -1,0 +1,2 @@
+-keep class com.mindmatrix.arogyaNidhi.data.model.** { *; }
+-keep class com.google.ai.** { *; }
